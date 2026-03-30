@@ -1,0 +1,39 @@
+{
+  "version": "v02B",
+  "coords": {
+    "convention": "z increases from source -> object -> masks -> detector",
+    "units": {
+      "length": "m"
+    },
+    "planes": {
+      "source_z_m": -0.01,
+      "object_z_m": 0.0,
+      "layer_z_m": [
+        0.005,
+        0.01
+      ],
+      "detector_z_m": 0.03
+    }
+  },
+  "sampling": {
+    "Nx": 256,
+    "Ny": 256,
+    "dx_m": 1.5e-06,
+    "dy_m": 1.5e-06,
+    "padding": {
+      "enabled": true,
+      "pad_x": 2048,
+      "pad_y": 2048
+    },
+    "roi": {
+      "enabled": false,
+      "x_slice": null,
+      "y_slice": null
+    }
+  },
+  "apertures": {
+    "enabled": false,
+    "type": null,
+    "params": {}
+  }
+}

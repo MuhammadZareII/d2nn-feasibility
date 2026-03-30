@@ -1,0 +1,36 @@
+{
+  "version": "v02B",
+  "spectrum": {
+    "lambda_m": [
+      5.000000000000001e-07,
+      5.1e-07,
+      5.2e-07,
+      5.3e-07,
+      5.4e-07,
+      5.5e-07,
+      5.6e-07
+    ],
+    "weights": [
+      0.06,
+      0.1,
+      0.18,
+      0.22,
+      0.18,
+      0.16,
+      0.1
+    ],
+    "label": "example_LED_530nm"
+  },
+  "power_model": {
+    "P_source_W": 0.001,
+    "coupling_efficiency": 0.5,
+    "notes": "Set P_source_W to enable photon budget + SNR feasibility checks."
+  },
+  "coherence": {
+    "spectral_incoherent_sum": true,
+    "angular_average": false,
+    "angles_rad": [],
+    "angle_weights": [],
+    "angular_model": "none"
+  }
+}

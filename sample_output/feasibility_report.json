@@ -1,0 +1,243 @@
+{
+  "version": "v02B",
+  "run_id": "SYS_2026-03-30T10-28-57Z_cf53d31cb2",
+  "created_utc": "2026-03-30T10:28:57Z",
+  "thresholds": {
+    "min_P_det_W": 1e-07,
+    "min_median_photons_per_pixel": 50.0,
+    "min_median_SNR": 5.0,
+    "max_energy_rel_err": 0.02
+  },
+  "results": {
+    "placeholder_run": true,
+    "lambda_effective_m": 5.324e-07,
+    "P_in_W": 0.0005,
+    "median_electrons_per_pixel": 48977542.49328992,
+    "median_SNR": 6998.395422401498,
+    "nominal_forward_simulation": {
+      "test_input": "gaussian",
+      "num_wavelength_bins": 7,
+      "lambda_m": [
+        5.000000000000001e-07,
+        5.1e-07,
+        5.2e-07,
+        5.3e-07,
+        5.4e-07,
+        5.5e-07,
+        5.6e-07
+      ],
+      "weights": [
+        0.06,
+        0.1,
+        0.18,
+        0.22,
+        0.18,
+        0.16,
+        0.1
+      ],
+      "bandlimit": true,
+      "fft_norm": "ortho",
+      "z_chain_m": [
+        0.005,
+        0.005,
+        0.019999999999999997
+      ]
+    },
+    "detector_mapping": {
+      "method": "sum",
+      "pixel_pitch_m": 3.45e-06,
+      "dx_m": 1.5e-06,
+      "dy_m": 1.5e-06,
+      "bx": 2,
+      "by": 2,
+      "bx_f": 2.3,
+      "by_f": 2.3,
+      "ratio_tol": 0.02,
+      "rel_err_x": 0.1499999999999999,
+      "rel_err_y": 0.1499999999999999,
+      "warning": "pixel_pitch/dx not close to integer: bx_f=2.300\u00e2\u2020\u20192, by_f=2.300\u00e2\u2020\u20192. Proceeding with nearest-integer binning; consider adjusting dx/dy or using a resampling integrator.",
+      "Nx_sim": 256,
+      "Ny_sim": 256,
+      "Nx_det": 128,
+      "Ny_det": 128,
+      "crop_origin_sim": {
+        "x0": 0,
+        "y0": 0
+      },
+      "crop_size_sim": {
+        "Nx_use": 256,
+        "Ny_use": 256
+      },
+      "effective_pitch_x_m": 3e-06,
+      "effective_pitch_y_m": 3e-06,
+      "crop_energy_fraction": 1.0,
+      "capture_fraction_used_sim": null,
+      "capture_fraction_used_det": null
+    },
+    "validation_sampling": {
+      "z_chain_m": [
+        0.005,
+        0.005,
+        0.019999999999999997
+      ],
+      "z_worst_checked_m": 0.019999999999999997,
+      "prop_fraction_min": 1.0,
+      "prop_fraction_max": 1.0,
+      "safe_fraction_min": 1.0,
+      "safe_fraction_max": 1.0,
+      "fx_nyquist_cyc_per_m": 333333.3333333333,
+      "fy_nyquist_cyc_per_m": 333333.3333333333,
+      "edge_energy_ratio_32px": 0.34026262796481627,
+      "edge_ratio_max_allowed": 0.2,
+      "safe_fraction_min_allowed": 0.1,
+      "sampling_ok": false
+    },
+    "validation_energy_v2": {
+      "run_id": "SYS_2026-03-30T10-28-57Z_cf53d31cb2",
+      "created_utc": "2026-03-30T10:31:32Z",
+      "test_input": "gaussian",
+      "engine": {
+        "bandlimit": true,
+        "fft_norm": "ortho"
+      },
+      "z_chain_m": [
+        0.005,
+        0.005,
+        0.019999999999999997
+      ],
+      "expected_scale_intensity": 1.0,
+      "max_rel_err_allowed": 0.02,
+      "rel_err_pad_min": 0.41920454493569387,
+      "rel_err_pad_max": 0.4287192342847036,
+      "rel_err_pad_median": 0.4231969120863739,
+      "energy_ok_numerical": false,
+      "capture_fraction_min": 0.04593726118859275,
+      "capture_fraction_max": 0.06510060949291611,
+      "capture_fraction_median": 0.05290042557643824
+    },
+    "validation_power_photon_snr_det": {
+      "run_id": "SYS_2026-03-30T10-28-57Z_cf53d31cb2",
+      "created_utc": "2026-03-30T10:31:32Z",
+      "assumptions": {
+        "A_pass_fail_definition": "captured power inside detector-grid pixels (within simulated window)",
+        "B_report_definition": "estimated total plane power using capture_fraction",
+        "P_source_W_means": "power delivered into the simulated window at the input plane (before propagation)",
+        "detector_option": "Option B (pixel integration / binning)"
+      },
+      "detector_mapping": {
+        "method": "sum",
+        "pixel_pitch_m": 3.45e-06,
+        "dx_m": 1.5e-06,
+        "dy_m": 1.5e-06,
+        "bx": 2,
+        "by": 2,
+        "bx_f": 2.3,
+        "by_f": 2.3,
+        "ratio_tol": 0.02,
+        "rel_err_x": 0.1499999999999999,
+        "rel_err_y": 0.1499999999999999,
+        "warning": "pixel_pitch/dx not close to integer: bx_f=2.300\u00e2\u2020\u20192, by_f=2.300\u00e2\u2020\u20192. Proceeding with nearest-integer binning; consider adjusting dx/dy or using a resampling integrator.",
+        "Nx_sim": 256,
+        "Ny_sim": 256,
+        "Nx_det": 128,
+        "Ny_det": 128,
+        "crop_origin_sim": {
+          "x0": 0,
+          "y0": 0
+        },
+        "crop_size_sim": {
+          "Nx_use": 256,
+          "Ny_use": 256
+        },
+        "effective_pitch_x_m": 3e-06,
+        "effective_pitch_y_m": 3e-06,
+        "crop_energy_fraction": 1.0,
+        "capture_fraction_used_sim": null,
+        "capture_fraction_used_det": null
+      },
+      "detector_grid": {
+        "Nx_det": 128,
+        "Ny_det": 128
+      },
+      "spectrum": {
+        "lambda_eff_m_report_only": 5.324e-07,
+        "E_photon_eff_J": 3.7347972474158217e-19,
+        "num_bins": 7
+      },
+      "power_A_captured_window": {
+        "P_in_window_W": 0.0005,
+        "capture_fraction_used": 0.05290042557643824,
+        "P_det_captured_W": 2.645021278821912e-05,
+        "median_P_pix_W": 1.2330552414021654e-09
+      },
+      "power_B_total_plane_est_report_only": {
+        "P_total_plane_est_W": 0.0005,
+        "note": "Reported only; not used for pass/fail."
+      },
+      "detector_nonidealities": {
+        "prnu_sigma": 0.0,
+        "crosstalk_alpha": 0.0
+      },
+      "photon_budget_A": {
+        "t_exp_s": 0.005,
+        "QE": 0.5,
+        "median_electrons_per_pixel": 8253829.858202745
+      },
+      "snr_A": {
+        "read_noise_e": 2.0,
+        "dark_rate_e_per_s": 1.0,
+        "median_SNR": 2872.9472416325816
+      },
+      "thresholds_used": {
+        "min_P_det_W": 1e-07,
+        "min_median_photons_per_pixel": 50.0,
+        "min_median_SNR": 5.0
+      },
+      "pass_fail": {
+        "power_ok": true,
+        "snr_ok": true
+      }
+    }
+  },
+  "pass_fail": {
+    "sampling_ok": false,
+    "energy_ok": false,
+    "power_ok": true,
+    "snr_ok": true,
+    "overall_pass": null,
+    "energy_ok_numerical": false
+  },
+  "artifacts": {
+    "detector_I_unitless": "detector_I_unitless.npy",
+    "detector_P_pix_W": "detector_P_pix_W.npy",
+    "detector_electrons": "detector_electrons.npy",
+    "detector_snr": "detector_snr.npy",
+    "fig_I": "detector_I_unitless.png",
+    "fig_logP": "detector_logP.png",
+    "fig_snr": "detector_snr.png",
+    "object_gaussian_amp": "object_gaussian_amp.npy",
+    "object_grating_amp": "object_grating_amp.npy",
+    "fig_object_gaussian": "object_gaussian_amp.png",
+    "fig_object_grating": "object_grating_amp.png",
+    "detector_I_lambda_npz": "detector_I_lambda.npz",
+    "detector_I_mixed_npy": "detector_I_mixed.npy",
+    "detector_I_det_mixed_npy": "detector_I_det_mixed.npy",
+    "fig_detector_I_mixed_SIM": "detector_I_mixed_SIM_gaussian.png",
+    "fig_detector_logI_mixed_SIM": "detector_logI_mixed_SIM_gaussian.png",
+    "fig_detector_I_mixed_DET": "detector_I_mixed_DET_gaussian.png",
+    "fig_detector_logI_mixed_DET": "detector_logI_mixed_DET_gaussian.png",
+    "asm_sampling_diagnostics": "asm_sampling_diagnostics.json",
+    "fig_edge_check": "detector_I_mixed_for_edge_check.png",
+    "energy_consistency_v2_csv": "energy_consistency_v2_per_lambda.csv",
+    "energy_consistency_v2_summary": "energy_consistency_v2_summary.json",
+    "fig_energy_rel_err_padded": "energy_rel_err_padded_vs_lambda.png",
+    "fig_capture_fraction": "capture_fraction_vs_lambda.png",
+    "power_photon_snr_summary_det": "power_photon_snr_summary_det.json",
+    "detector_P_pix_W_det": "detector_P_pix_W_det.npy",
+    "detector_electrons_expected_det": "detector_electrons_expected_det.npy",
+    "detector_snr_map_det": "detector_snr_map_det.npy",
+    "fig_detector_logP_A_DET": "detector_logP_A_captured_DET.png",
+    "fig_detector_SNR_A_DET": "detector_SNR_map_A_DET.png",
+    "fig_electrons_hist_A_DET": "electrons_hist_A_DET.png"
+  }
+}

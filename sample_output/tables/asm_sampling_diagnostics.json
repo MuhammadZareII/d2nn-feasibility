@@ -1,0 +1,92 @@
+{
+  "run_id": "SYS_2026-03-30T10-28-57Z_cf53d31cb2",
+  "created_utc": "2026-03-30T10:30:06Z",
+  "grid": {
+    "Nx": 256,
+    "Ny": 256,
+    "dx_m": 1.5e-06,
+    "dy_m": 1.5e-06,
+    "pad_x": 2048,
+    "pad_y": 2048
+  },
+  "engine": {
+    "bandlimit": true,
+    "fft_norm": "ortho"
+  },
+  "per_lambda": [
+    {
+      "lambda_m": 5.000000000000001e-07,
+      "z_checked_m": 0.019999999999999997,
+      "prop_fraction": 1.0,
+      "bandlimit_applied": true,
+      "safe_fraction": 1.0,
+      "safe_cone_alpha": 0.95
+    },
+    {
+      "lambda_m": 5.1e-07,
+      "z_checked_m": 0.019999999999999997,
+      "prop_fraction": 1.0,
+      "bandlimit_applied": true,
+      "safe_fraction": 1.0,
+      "safe_cone_alpha": 0.95
+    },
+    {
+      "lambda_m": 5.2e-07,
+      "z_checked_m": 0.019999999999999997,
+      "prop_fraction": 1.0,
+      "bandlimit_applied": true,
+      "safe_fraction": 1.0,
+      "safe_cone_alpha": 0.95
+    },
+    {
+      "lambda_m": 5.3e-07,
+      "z_checked_m": 0.019999999999999997,
+      "prop_fraction": 1.0,
+      "bandlimit_applied": true,
+      "safe_fraction": 1.0,
+      "safe_cone_alpha": 0.95
+    },
+    {
+      "lambda_m": 5.4e-07,
+      "z_checked_m": 0.019999999999999997,
+      "prop_fraction": 1.0,
+      "bandlimit_applied": true,
+      "safe_fraction": 1.0,
+      "safe_cone_alpha": 0.95
+    },
+    {
+      "lambda_m": 5.5e-07,
+      "z_checked_m": 0.019999999999999997,
+      "prop_fraction": 1.0,
+      "bandlimit_applied": true,
+      "safe_fraction": 1.0,
+      "safe_cone_alpha": 0.95
+    },
+    {
+      "lambda_m": 5.6e-07,
+      "z_checked_m": 0.019999999999999997,
+      "prop_fraction": 1.0,
+      "bandlimit_applied": true,
+      "safe_fraction": 1.0,
+      "safe_cone_alpha": 0.95
+    }
+  ],
+  "summary": {
+    "z_chain_m": [
+      0.005,
+      0.005,
+      0.019999999999999997
+    ],
+    "z_worst_checked_m": 0.019999999999999997,
+    "prop_fraction_min": 1.0,
+    "prop_fraction_max": 1.0,
+    "safe_fraction_min": 1.0,
+    "safe_fraction_max": 1.0,
+    "fx_nyquist_cyc_per_m": 333333.3333333333,
+    "fy_nyquist_cyc_per_m": 333333.3333333333,
+    "edge_energy_ratio_32px": 0.34026262796481627,
+    "edge_ratio_max_allowed": 0.2,
+    "safe_fraction_min_allowed": 0.1,
+    "sampling_ok": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "SYS_2026-03-30T10-28-57Z_cf53d31cb2",
+  "created_utc": "2026-03-30T10:31:32Z",
+  "test_input": "gaussian",
+  "engine": {
+    "bandlimit": true,
+    "fft_norm": "ortho"
+  },
+  "z_chain_m": [
+    0.005,
+    0.005,
+    0.019999999999999997
+  ],
+  "expected_scale_intensity": 1.0,
+  "max_rel_err_allowed": 0.02,
+  "rel_err_pad_min": 0.41920454493569387,
+  "rel_err_pad_max": 0.4287192342847036,
+  "rel_err_pad_median": 0.4231969120863739,
+  "energy_ok_numerical": false,
+  "capture_fraction_min": 0.04593726118859275,
+  "capture_fraction_max": 0.06510060949291611,
+  "capture_fraction_median": 0.05290042557643824
+}

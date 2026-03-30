@@ -1,0 +1,31 @@
+{
+  "version": "v02B",
+  "sensor": {
+    "pixel_pitch_m": 3.45e-06,
+    "Nx": 256,
+    "Ny": 256,
+    "active_area": {
+      "enabled": false,
+      "Nx": null,
+      "Ny": null
+    }
+  },
+  "exposure": {
+    "t_exp_s": 0.005
+  },
+  "quantum": {
+    "QE_model": "constant",
+    "QE": 0.5,
+    "QE_vs_lambda": []
+  },
+  "noise": {
+    "include_shot_noise": true,
+    "read_noise_e": 2.0,
+    "dark_current_e_per_s": 1.0
+  },
+  "digitization": {
+    "enabled": false,
+    "adc_bits": 12,
+    "full_well_e": null
+  }
+}
