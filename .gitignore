@@ -32,3 +32,11 @@ data/
 # OS artifacts
 .DS_Store
 Thumbs.db
+
+# Notes and articles (not for repo)
+_notes/
+paper/
+NOTES.md
+__pycache__/
+*.pyc
+*.pyo
